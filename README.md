@@ -23,6 +23,7 @@
 | [0739-daily-temperatures](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0739-daily-temperatures) |
 | [1071-binary-prefix-divisible-by-5](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1071-binary-prefix-divisible-by-5) |
 | [1127-last-stone-weight](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1127-last-stone-weight) |
+| [1202-smallest-string-with-swaps](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1202-smallest-string-with-swaps) |
 | [1479-construct-target-array-with-multiple-sums](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1479-construct-target-array-with-multiple-sums) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 | [1510-find-lucky-integer-in-an-array](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1510-find-lucky-integer-in-an-array) |
@@ -58,6 +59,7 @@
 | [0169-majority-element](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0169-majority-element) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0645-set-mismatch) |
+| [1202-smallest-string-with-swaps](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1202-smallest-string-with-swaps) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 | [1510-find-lucky-integer-in-an-array](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1510-find-lucky-integer-in-an-array) |
 | [1995-finding-pairs-with-a-certain-sum](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1995-finding-pairs-with-a-certain-sum) |
@@ -76,6 +78,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0645-set-mismatch) |
+| [1202-smallest-string-with-swaps](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1202-smallest-string-with-swaps) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 | [2215-finding-3-digit-even-numbers](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/2215-finding-3-digit-even-numbers) |
 | [2263-maximum-running-time-of-n-computers](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/2263-maximum-running-time-of-n-computers) |
@@ -131,6 +134,7 @@
 | [0796-rotate-string](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0796-rotate-string) |
 | [0800-letter-case-permutation](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0800-letter-case-permutation) |
 | [0858-masking-personal-information](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0858-masking-personal-information) |
+| [1202-smallest-string-with-swaps](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1202-smallest-string-with-swaps) |
 | [1302-delete-characters-to-make-fancy-string](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1302-delete-characters-to-make-fancy-string) |
 | [1756-minimum-deletions-to-make-string-balanced](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1756-minimum-deletions-to-make-string-balanced) |
 | [1818-maximum-score-from-removing-substrings](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1818-maximum-score-from-removing-substrings) |
@@ -218,6 +222,7 @@
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0386-lexicographical-numbers](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0386-lexicographical-numbers) |
+| [1202-smallest-string-with-swaps](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1202-smallest-string-with-swaps) |
 ## Trie
 |  |
 | ------- |
@@ -236,6 +241,7 @@
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0104-maximum-depth-of-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Tree
 |  |
 | ------- |
@@ -318,4 +324,8 @@
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/0686-repeated-string-match) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/saptarshisarkar20/LeetCode2025/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
